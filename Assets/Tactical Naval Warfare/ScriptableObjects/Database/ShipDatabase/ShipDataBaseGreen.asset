@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fea72052c1aa01a408a8fcc03369cd71, type: 3}
+  m_Name: ShipDataBaseGreen
+  m_EditorClassIdentifier: Assembly-CSharp::ShipDatabase
+  NameBoat: La Piinta
+  EquippedCannon: {fileID: 11400000, guid: e22583bac40c459409d0497e5ebde51b, type: 2}
+  NameColor: Green
+  color: {r: 0.044818256, g: 0.6509434, b: 0.033775367, a: 0}
+  Ship: {fileID: 569967581806351137, guid: 4c2c646a3cdecb74e9b72bb349d53b1b, type: 3}
+  hpMaximum: 400

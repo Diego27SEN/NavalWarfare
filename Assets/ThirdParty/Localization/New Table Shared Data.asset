@@ -1,0 +1,196 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: New Table Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: New Table
+  m_TableCollectionNameGuidString: 47ac9dc943359d24fa40ce12c42fb6aa
+  m_Entries:
+  - m_Id: 5037363200
+    m_Key: TITLE CARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7650414592
+    m_Key: PLAY OPTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10045362176
+    m_Key: OPTIONS OPTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11819552768
+    m_Key: QUIT OPTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13593743360
+    m_Key: LANGUAGE OPTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16965963776
+    m_Key: SOUND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18421387264
+    m_Key: 'MAP SELECTION OPTION
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19776147456
+    m_Key: RETURN OPTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20501762048
+    m_Key: MAP 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21512589312
+    m_Key: MAP 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22192066560
+    m_Key: MAP 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 396760924225536
+    m_Key: MAP 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2150852839944192
+    m_Key: SPANISH LETTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2150895072391168
+    m_Key: ENGLISH LETTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2150932057763840
+    m_Key: FRENCH LETTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2151009325232128
+    m_Key: VOLUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2151022688284672
+    m_Key: CONTROLS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523173980794880
+    m_Key: Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523176933584896
+    m_Key: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523178007326720
+    m_Key: Shoot Cannon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7199117562163200
+    m_Key: Select Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7221344315715584
+    m_Key: CREDITS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7221347599855616
+    m_Key: PROGRAMS USED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7221355829080064
+    m_Key: 'MEMBERS
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9754447140007936
+    m_Key: BEGIN BUTTON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9764296154329088
+    m_Key: Map 1 Info
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9775864644546560
+    m_Key: Loading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12302476622626816
+    m_Key: Info Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12302664233844736
+    m_Key: Boat name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12302827581014016
+    m_Key: Turn Order
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12302953544351744
+    m_Key: Health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303157240725504
+    m_Key: Shoot Canno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303276430262272
+    m_Key: Finish turn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303443892043776
+    m_Key: Power ups
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303754912268288
+    m_Key: Dice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303908889362432
+    m_Key: Ammo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12304083619872768
+    m_Key: Aim Cannon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13080766330351616
+    m_Key: ShootCountText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13088938843615232
+    m_Key: Value Obtained
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13102406736982016
+    m_Key: No Ammo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17301332014931968
+    m_Key: Winning
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 9205554920321974388
+  references:
+    version: 2
+    RefIds:
+    - rid: 9205554920321974388
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1779297847798

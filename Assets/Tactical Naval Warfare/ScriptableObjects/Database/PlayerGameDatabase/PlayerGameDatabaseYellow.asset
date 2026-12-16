@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfbbf8bab0268ce48a74e4c94ba62dfc, type: 3}
+  m_Name: PlayerGameDatabaseYellow
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerGameDatabase
+  PlayerID: 1
+  SelectedShip: {fileID: 11400000, guid: 6cb34fd8f4550c04aa560720b159957a, type: 2}
+  soldierNPC: {fileID: 11400000, guid: c73f6ccfa2109f846893c8b6420bd31c, type: 2}
+  currentScore: 0
+  npcsLive: 8
+  shipDestroyed: 0

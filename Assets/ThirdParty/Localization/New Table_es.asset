@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: New Table_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 47ac9dc943359d24fa40ce12c42fb6aa, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 13593743360
+    m_Localized: Lenguaje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11819552768
+    m_Localized: Salir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10045362176
+    m_Localized: Opciones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7650414592
+    m_Localized: Jugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5037363200
+    m_Localized: GUERRERO NAVAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19776147456
+    m_Localized: <-- Regresar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18421387264
+    m_Localized: Escoge tu mapa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20501762048
+    m_Localized: 'Mar Tropical
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 396760924225536
+    m_Localized: Ruinas Maritimas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22192066560
+    m_Localized: 'El Triangulo de Las Bermudas '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21512589312
+    m_Localized: Hielos Antarticos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2151022688284672
+    m_Localized: Controles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2151009325232128
+    m_Localized: Volumen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2150852839944192
+    m_Localized: Espanol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2150895072391168
+    m_Localized: Ingles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2150932057763840
+    m_Localized: Frances
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16965963776
+    m_Localized: Sonido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523173980794880
+    m_Localized: Moverse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523176933584896
+    m_Localized: Pausa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2523178007326720
+    m_Localized: Disparar Canon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7199117562163200
+    m_Localized: Escoge un idioma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7221355829080064
+    m_Localized: Integrantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7221347599855616
+    m_Localized: PROGRAMAS USADOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7221344315715584
+    m_Localized: CREDITS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9764296154329088
+    m_Localized: Un lugar tranquilo y fresco, convertido en terreno para una fuerte
+      batalla maritima
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9775864644546560
+    m_Localized: Cargando.....
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12302476622626816
+    m_Localized: "\xA1Tira el dado primero antes de pasar de turno!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12302664233844736
+    m_Localized: Nombre del bote
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12302827581014016
+    m_Localized: Orden de Turnos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12302953544351744
+    m_Localized: Vida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303157240725504
+    m_Localized: Disparar Canon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303276430262272
+    m_Localized: Terminar Turno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303443892043776
+    m_Localized: Cartas de Poder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303754912268288
+    m_Localized: Tirar Dado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12303908889362432
+    m_Localized: Municion 10/10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12304083619872768
+    m_Localized: Apuntar canon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13080766330351616
+    m_Localized: Tira el dado para conseguir disparos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13088938843615232
+    m_Localized: 'Disparos Obtenidos: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13102406736982016
+    m_Localized: 'Ya no tienes disparos
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17301332014931968
+    m_Localized: 'El Ganador es:'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
